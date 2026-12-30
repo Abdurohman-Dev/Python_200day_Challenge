@@ -1,0 +1,4 @@
+Transport, 50
+Lunch, 120
+Coffee, 30
+dinner, 150

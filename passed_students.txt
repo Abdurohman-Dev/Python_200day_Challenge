@@ -1,0 +1,5 @@
+Student Name: Abebe | Score: 80
+Student Name: Almaz | Score: 90
+Student Name: abrham | Score: 74
+Student Name: abdella | Score: 78
+Student Name: abduselam | Score: 64

@@ -1,0 +1,7 @@
+=== DAILY EXPENSE SUMMARY ===
+-Transport: 50 ETB
+-Lunch: 120 ETB
+-Coffee: 30 ETB
+-dinner: 150 ETB
+-------------------------------
+Total Expense:350 ETB

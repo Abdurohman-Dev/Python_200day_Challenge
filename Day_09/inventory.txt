@@ -1,0 +1,5 @@
+Laptop, 1200, 5
+Phone, 800, 10
+Tablet, 450, 0
+Monitor, 300, 8
+Keyboard, 50, 15

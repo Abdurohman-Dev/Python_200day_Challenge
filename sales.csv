@@ -1,0 +1,9 @@
+Transaction_ID,Product,Category,Price,Quantity
+T101,Laptop,Electronics,40000,12
+T102,Chair,Furniture,3000,35
+T103,Phone,Electronics,20000,47
+T104,Table,Furniture,7000,12
+T105,Monitor,Electronics,10000,70
+T106,Tablet,Electronics,22000,17
+T107,Headset,Electronics,1200,170
+T108,Ac,Electronics,122000,8
